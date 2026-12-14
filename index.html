@@ -5,7 +5,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Diego Alejandro Escobar Barahona — Junior Data Engineer, Cloud Data Engineer, and Analytics Engineer specializing in Google Cloud Platform (BigQuery, Dataform SQLX, Cloud Run), Medallion Lakehouse architectures, PostgreSQL (pgvector) RAG services (Python, FastAPI), and empirical ML benchmarking.">
-  <title>Diego Alejandro Escobar Barahona | Data &amp; Analytics Engineer Portfolio</title>
+  <title>Diego Alejandro Escobar Barahona | Data, Cloud &amp; Applied AI Engineer Portfolio</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bapatata688.github.io/resume/">
+  <meta property="og:title" content="Diego Alejandro Escobar Barahona | Data, Cloud &amp; Applied AI Engineer">
+  <meta property="og:description" content="GCP Medallion Lakehouses (BigQuery, Dataform SQLX), PostgreSQL (pgvector) RAG Copilot (FastAPI, ONNX), and OntoTab ML Benchmark Research.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --primary: #0f172a;
@@ -22,6 +29,10 @@
       --border: #e2e8f0;
       --badge-bg: rgba(255, 255, 255, 0.14);
       --badge-border: rgba(255, 255, 255, 0.26);
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     * {
@@ -474,6 +485,143 @@
       .project-card {
         padding: 20px;
       }
+
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .section-nav {
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding: 12px 16px;
+      }
+    }
+
+    /* Sticky Quick Nav */
+    .section-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 12px 24px;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-nav a {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .section-nav a:hover {
+      color: var(--accent);
+      background-color: var(--accent-soft);
+    }
+
+    /* Verified Impact KPI Strip */
+    .kpi-strip {
+      padding: 28px 48px;
+      background-color: var(--bg-subtle);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .kpi-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+
+    .kpi-value {
+      font-family: 'JetBrains Mono', 'Consolas', monospace;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .kpi-label {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Benchmark Table */
+    .bench-table-wrap {
+      overflow-x: auto;
+      margin-top: 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background-color: var(--bg-card);
+    }
+
+    .bench-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: left;
+    }
+
+    .bench-table th,
+    .bench-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bench-table th {
+      background-color: #f1f5f9;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .bench-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .status-pill {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background-color: #dcfce7;
+      color: #166534;
+      border: 1px solid #bbf7d0;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+
+      .container {
+        box-shadow: none;
+        border: none;
+      }
+
+      .section-nav {
+        display: none;
+      }
     }
   </style>
 </head>
@@ -484,7 +632,7 @@
     <header class="hero">
       <img src="profilePicture.jpg" alt="Diego Alejandro Escobar Barahona" class="profile-photo">
       <h1>Diego Alejandro Escobar Barahona</h1>
-      <p class="role">Junior Data Engineer &nbsp;|&nbsp; Cloud Data Engineer &nbsp;|&nbsp; Analytics Engineer</p>
+      <p class="role">Junior Data Engineer &nbsp;|&nbsp; Cloud &amp; Analytics Engineer &nbsp;|&nbsp; Applied AI (Python / FastAPI)</p>
 
       <div class="hero-badges">
         <a href="https://www.credly.com/badges/e27fea72-5eaf-47ee-a43c-43faa3a8fb10/public_url" target="_blank" rel="noopener noreferrer" class="hero-badge">
@@ -512,8 +660,41 @@
       </div>
     </header>
 
+    <!-- Sticky Section Navigation -->
+    <nav class="section-nav" aria-label="Portfolio sections">
+      <a href="#profile">Profile</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#skills">Skills</a>
+      <a href="#credentials">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Verified Engineering Metrics -->
+    <div class="kpi-strip">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-value">89</div>
+          <div class="kpi-label">Automated CI Tests Passing (ADIA v2.5.6 &middot; GitHub Actions)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">0.9553 F1</div>
+          <div class="kpi-label">ONNX Prompt-Injection Guard (0.9909 ROC-AUC &middot; CPU-only)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">30,000</div>
+          <div class="kpi-label">Credit Records Benchmarked (OntoTab &middot; 5&times;3 Nested CV)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">&lt;$1 / mo</div>
+          <div class="kpi-label">GCP FinOps Architecture (Cloud Run &amp; BigQuery Free Tier)</div>
+        </div>
+      </div>
+    </div>
+
     <!-- About Section -->
-    <section class="about">
+    <section class="about" id="profile">
       <div class="section-header">
         <h2>Professional Profile</h2>
       </div>
@@ -531,7 +712,7 @@
     </section>
 
     <!-- Experience Section -->
-    <section class="experience">
+    <section class="experience" id="experience">
       <div class="section-header">
         <h2>Professional Experience</h2>
       </div>
@@ -554,7 +735,7 @@
     </section>
 
     <!-- Featured Projects Section -->
-    <section class="projects">
+    <section class="projects" id="projects">
       <div class="section-header">
         <h2>Projects</h2>
       </div>
@@ -570,6 +751,7 @@
         <div class="project-links">
           <a href="https://github.com/bapatata688/adia" target="_blank" rel="noopener noreferrer" class="project-link-pill">GitHub Repository</a>
           <a href="https://adia-iota.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link-pill">Live App</a>
+          <span class="status-pill">CI 5/5 &middot; Cloud Run + Vercel</span>
         </div>
         <ul class="bullet-list">
           <li>Built a <strong>FastAPI + Pydantic v2 copilot</strong> with RAG over <strong>PostgreSQL + pgvector (384-d HNSW)</strong> and <strong>5 deterministic read-only SQL tools</strong> behind an Express JWT gateway injecting server-side <code>user_id</code> tenant isolation, verified on a <strong>24-case bilingual (ES/EN) eval suite</strong>.</li>
@@ -621,8 +803,56 @@
       </div>
     </section>
 
+    <!-- Applied AI Research Section -->
+    <section class="research" id="research">
+      <div class="section-header">
+        <h2>Applied AI Research</h2>
+      </div>
+      <div class="project-card">
+        <div class="item-header">
+          <div>
+            <div class="item-title">OntoTab: A Controlled Study of Ontology-Enriched Text for Tabular Credit Risk</div>
+            <div class="item-subtitle">Co-Author (2nd of 7) &mdash; GBM Applied AI Research (Preprint Approved for Technical Review)</div>
+          </div>
+          <div class="item-meta">2026</div>
+        </div>
+        <ul class="bullet-list">
+          <li>Led experimental activity <code>E01</code> across <strong>30,000 UCI Taiwan credit-default records</strong> under <strong>5&times;3 nested cross-validation</strong> and <strong>2,000-sample bootstrap</strong> evaluation using Logistic Regression, XGBoost, and MLP.</li>
+          <li>Evaluated ontology-enriched text representations encoded with <strong>frozen BGE-M3 (1,024 dims)</strong> against clean numeric features, demonstrating empirically when structured tabular channels outperform text enrichment.</li>
+        </ul>
+        <div class="bench-table-wrap">
+          <table class="bench-table">
+            <thead>
+              <tr>
+                <th>Experimental Arm (XGBoost)</th>
+                <th>Representation</th>
+                <th>Average Precision (AP)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>R5</strong> (Text-Only Ontology)</td>
+                <td>Frozen BGE-M3 (1,024 dims)</td>
+                <td><code>0.5069 AP</code></td>
+              </tr>
+              <tr>
+                <td><strong>R8</strong> (Numeric Baseline)</td>
+                <td>Engineered Tabular Features</td>
+                <td><code>0.5596 AP</code></td>
+              </tr>
+              <tr>
+                <td><strong>R9</strong> (Hybrid Model)</td>
+                <td>Combined Tabular + Text</td>
+                <td><code>0.5568 AP</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
     <!-- Technical Skills Section -->
-    <section class="skills">
+    <section class="skills" id="skills">
       <div class="section-header">
         <h2>Technical Skills</h2>
       </div>
@@ -665,7 +895,7 @@
     </section>
 
     <!-- Certifications Section -->
-    <section class="certifications">
+    <section class="certifications" id="credentials">
       <div class="section-header">
         <h2>Certifications &amp; Credentials</h2>
       </div>
@@ -737,7 +967,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section class="contact">
+    <section class="contact" id="contact">
       <div class="section-header">
         <h2>Contact</h2>
       </div>
@@ -770,7 +1000,7 @@
     </section>
 
     <footer>
-      &copy; 2026 Diego Alejandro Escobar Barahona &middot; Junior Data Engineer &amp; Analytics Engineer
+      &copy; 2026 Diego Alejandro Escobar Barahona &middot; Junior Data Engineer &amp; Applied AI Engineer
     </footer>
   </div>
 </body>
