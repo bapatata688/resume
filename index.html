@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Diego Alejandro Escobar Barahona — Junior Data Engineer, Cloud Data Engineer, and Analytics Engineer specializing in Google Cloud Platform (BigQuery, Dataform SQLX, Cloud Run), Medallion Lakehouse architectures, and empirical ML benchmarking.">
+  <meta name="description" content="Diego Alejandro Escobar Barahona — Junior Data Engineer, Cloud Data Engineer, and Analytics Engineer specializing in Google Cloud Platform (BigQuery, Dataform SQLX, Cloud Run), Medallion Lakehouse architectures, PostgreSQL (pgvector) RAG services (Python, FastAPI), and empirical ML benchmarking.">
   <title>Diego Alejandro Escobar Barahona | Data &amp; Analytics Engineer Portfolio</title>
   <style>
     :root {
@@ -520,11 +520,12 @@
       <p>
         <strong>Junior Data Engineer &amp; Analytics Engineer</strong> with enterprise internship experience at
         <strong>GBM (IBM &amp; Google Cloud Premier Partner)</strong>, hands-on project experience designing a
-        cloud-native <strong>Medallion Data Lakehouse architecture on Google Cloud Platform (GCP)</strong>, and
-        co-author in empirical credit-risk research (<strong>OntoTab</strong>, 30,000 records).
+        cloud-native <strong>Medallion Data Lakehouse architecture on Google Cloud Platform (GCP)</strong>,
+        building production <strong>PostgreSQL (pgvector) RAG services with Python/FastAPI</strong>, and
+        co-authoring empirical credit-risk research (<strong>OntoTab</strong>, 30,000 records).
         <strong>Google Cloud Certified &mdash; Associate Data Practitioner</strong>, fluent in
         <strong>English (C1 Advanced, EF SET 66/100; Listening C2 Proficient)</strong> and native Spanish speaker,
-        with hands-on experience in <strong>BigQuery, Dataform (SQLX), SQL, Python, and Spec-Driven Development (SDD)</strong>,
+        with hands-on experience in <strong>BigQuery, Dataform (SQLX), SQL, Python, FastAPI, Spec-Driven Development (SDD)</strong>,
         and working knowledge of <strong>Datastream CDC, IBM InfoSphere DataStage, and IBM DB2 LUW on Linux RHEL</strong>.
       </p>
     </section>
@@ -556,6 +557,37 @@
     <section class="projects">
       <div class="section-header">
         <h2>Projects</h2>
+      </div>
+
+      <div class="project-card">
+        <div class="item-header">
+          <div>
+            <div class="item-title">ADIA (v2.5.6) &mdash; Multi-Tenant POS with Agentic RAG Copilot</div>
+            <div class="item-subtitle">FastAPI AI Microservice, pgvector Semantic Search &amp; ONNX Prompt Guard</div>
+          </div>
+          <div class="item-meta">2025 &ndash; 2026</div>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/bapatata688/adia" target="_blank" rel="noopener noreferrer" class="project-link-pill">GitHub Repository</a>
+          <a href="https://adia-iota.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link-pill">Live App</a>
+        </div>
+        <ul class="bullet-list">
+          <li>Built a <strong>FastAPI + Pydantic v2 copilot</strong> with RAG over <strong>PostgreSQL + pgvector (384-d HNSW)</strong> and <strong>5 deterministic read-only SQL tools</strong> behind an Express JWT gateway injecting server-side <code>user_id</code> tenant isolation, verified on a <strong>24-case bilingual (ES/EN) eval suite</strong>.</li>
+          <li>Trained and exported a <strong>231 KB ONNX MLP prompt-injection classifier</strong> sharing the 384-dim multilingual MiniLM ONNX encoder (CPU-only, <code>0 MB</code> extra backbone RAM, <strong>0.9553 F1 / 0.9909 ROC-AUC</strong> on <code>safe-guard</code>, <code>n=800</code>; <strong>1.00 F1 / 0.00 FPR</strong> with lexical layer on bilingual evals).</li>
+          <li>Exposed the same 5 read-only analytics tools via a tenant-bound Python <strong>FastMCP</strong> server and gated CI on <strong>89 automated tests</strong> across GitHub Actions (Python, Express, React).</li>
+          <li>Deployed on private <strong>Google Cloud Run</strong> (<code>1 GiB</code>, OIDC auth) + Neon Serverless PostgreSQL + Vercel at <strong>&lt;$1/mo FinOps</strong>.</li>
+        </ul>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">FastAPI</span>
+          <span class="tech-tag">PostgreSQL (pgvector)</span>
+          <span class="tech-tag">ONNX Runtime</span>
+          <span class="tech-tag">FastMCP</span>
+          <span class="tech-tag">Node.js 20</span>
+          <span class="tech-tag">React 18</span>
+          <span class="tech-tag">Cloud Run</span>
+          <span class="tech-tag">GitHub Actions CI</span>
+        </div>
       </div>
 
       <div class="project-card">
@@ -604,10 +636,11 @@
           </p>
         </div>
         <div class="skill-card">
-          <h3>Data Modeling, ETL &amp; ML</h3>
+          <h3>Data Modeling, ETL, RAG &amp; ML</h3>
           <p>
             <strong>Medallion Architecture</strong> (Bronze/Silver/Gold), <strong>Star Schema</strong> (Fact/Dimension Tables),
-            Data Quality Assertions, Lucidchart, familiar with <strong>IBM InfoSphere DataStage</strong>;
+            Data Quality Assertions, <strong>PostgreSQL pgvector RAG (HNSW)</strong>, <strong>ONNX Runtime</strong>, <strong>FastMCP</strong>,
+            Lucidchart, familiar with <strong>IBM InfoSphere DataStage</strong>;
             5&times;3 Nested Cross-Validation, Bootstrap Resampling, XGBoost, Logistic Regression, BGE-M3 Embeddings.
           </p>
         </div>
@@ -615,14 +648,16 @@
           <h3>Languages &amp; Engineering</h3>
           <p>
             <strong>SQL</strong> (GoogleSQL, PostgreSQL 18, CTEs, Window Functions, DDL/DML),
-            <strong>Python 3.11</strong> (Pandas, PyArrow, NumPy), Spec-Driven Development (SDD),
-            AI-Assisted Workflows, Bash, PowerShell.
+            <strong>Python 3.11+</strong> (FastAPI, Pandas, PyArrow, NumPy),
+            <strong>JavaScript</strong> (Node.js 20, Express.js, React 18),
+            Spec-Driven Development (SDD), Bash, PowerShell.
           </p>
         </div>
         <div class="skill-card">
           <h3>Databases, Infra &amp; Languages</h3>
           <p>
-            Familiar with <strong>IBM DB2 LUW</strong> and <strong>Linux RHEL</strong>; Docker, Git/SSH, Azure DevOps.<br>
+            <strong>PostgreSQL</strong> (Neon, pgvector), SQLite, familiar with <strong>IBM DB2 LUW</strong> and <strong>Linux RHEL</strong>;
+            Docker (containers), Git/SSH, GitHub Actions CI, Azure DevOps.<br>
             <strong>Spoken Languages:</strong> Spanish (Native), English (C1 Advanced &mdash; EF SET 66/100: Listening C2, Reading C1, Speaking C1, Writing B2).
           </p>
         </div>
@@ -662,7 +697,7 @@
                 EF SET English Certificate &mdash; C1 Advanced (66/100)
               </a>
             </div>
-            <div class="credential-detail">Listening C2 Proficient (75) &middot; Reading C1 (66) &middot; Speaking C1 (66) &middot; Writing B2 (58)</div>
+            <div class="credential-detail">Listening C2 Proficient (75) &middot; Reading C1 (67) &middot; Speaking C1 (69) &middot; Writing B2 (51)</div>
           </div>
           <div class="credential-date">Jan 2026</div>
         </div>
